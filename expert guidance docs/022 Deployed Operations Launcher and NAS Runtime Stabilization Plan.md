@@ -1,5 +1,7 @@
 # Deployed Operations Launcher and NAS Runtime Stabilization Plan
 
+**4be.4 manual-recording review, approved December 7, 2026.** Qualify v3 manual recording through the Operations controls for all four areas. Stop freezes, Save publishes, Resume continues the same sequence, and confirmed Discard records cancellation. Prove a failed Close write can retry in-session with its original identity and metadata. Verify legacy reads, local search and newest-first selection, and guide authoring, viewing and replay. Exercise the Shipping launcher independently of the Admin list-order defect. Per-action annotations remain a separate follow-up.
+
 **November 27, 2026, B1 multi-step interruption.** A bound Run all guide
 required Seed APPLIED followed by Receiving OPENED, with the Seed event
 as its source-events conclusion. On separate fresh Training destinations,

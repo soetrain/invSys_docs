@@ -4538,6 +4538,12 @@ must retain current policy restrictions and identify missing/corrupt entries as
 incomplete evidence. This is a storage refinement under D18 semantic inheritance;
 it does not relax the full coverage, limits, evaluation or acceptance contract.
 
+**D18 manual recording review (owner approved December 7, 2026).** The existing v1 diagnostic records and v2 expected-conclusion records retain their readers and semantics. New manual recordings use v3 on the same journal, identities, integrity chain, limits and expectation model. Replay-owned capture retains its automatic closure. During manual capture Stop freezes collection and opens an Operations review. Resume reuses the sequence, action ordinals and expectation. Recorder and review interactions never enter the observation stream.
+
+Save requires a nonblank single-line title (Name, up to 100 characters) and accepts an optional single-line purpose (Instructions, up to 500 characters). The Start timestamp identifies the beginning of the recording. The saved Close timestamp identifies the final capture boundary. Only a successfully published stopped Close commits these fields and constitutes a saved manual recording. A failed Save retains the frozen draft and fields in the current Excel session. Retry uses the same recording identity and closure version. Confirmed Discard appends a Cancelled Close and excludes it from saved results. Closing Excel ends the live draft. An interrupted journal is diagnostic evidence and cannot resume after restart.
+
+The saved list orders recordings newest first, searches the local snapshot including title and purpose, and provides a readable fallback for older recordings. Recording identity remains independent of title. Shipping open and close are distinct navigation actions owned by Operations. A saved policy predating these controls grants no implicit capture. The remaining recording stays available while the owner receives an update-policy notice. Guide creation, viewing and replay continue to use the original evidence and stable identifiers. Per-action annotation is a separate proposal.
+
 **4be.4 saved-run read surface refinement:** The Events-only `btnActionPaths`
 opens one reusable Operations-owned `frmActionPaths`, bound to the launching
 Viewer context. Its window title is **Action Paths**, including packages that

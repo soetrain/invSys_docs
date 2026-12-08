@@ -291,6 +291,10 @@ evidence above. Legacy compatibility, broader regression and visible NAS
 review are still required before acceptance. See Architecture v4.11
 D18-COURSE-01 and Plan 022.
 
+**Manual recording review, December 7, 2026.** In Viewer → Events, Stop Recording pauses collection and opens Review recording. Enter a title and an optional purpose. Resume recording keeps the same sequence. Save recording publishes the reviewed actions. A storage failure leaves the draft available for retry in the same Excel session. Discard requires a second click on Confirm discard. Keep draft returns to review. Closing the review window keeps the draft paused. Stop Recording reopens it. Restarting Excel ends the draft.
+
+Saved recordings appear newest first. Search recordings filters the loaded titles, purposes, timestamps, areas and IDs. The list shows a fallback name for an older recording and omits confirmed cancellations. Shipping and Close Shipping are sequence-eligible navigation controls in catalog 50. An earlier saved policy must be updated by an authorized administrator to include those controls. The candidate passed 53/53 packaged recording checks and 104/104 Receiving guide/replay checks. Visible acceptance on the reporting warehouse is pending.
+
 **Action Paths Search visible NAS review, 2026-11-21:** Justin reports that
 Search recordings works in the disposable WHT7025AE library with 29 saved
 recordings. The screenshot shows a query filtering the list; this is qualitative
@@ -10470,8 +10474,8 @@ calculated column geometry and remain readable/aligned during resize.
 | `lblEventsSource`, `cboEventsSource` | **Source** — All sources; candidate | Displays Inventory, Designs, User activity, Box designs and Held shipments when supplied by the loaded projection. |
 | `lblEventsOutcome`, `cboEventsOutcome` | **Recorded outcome** — All outcomes; candidate | Matches a recorded outcome while retaining all attempt/result lines. Unavailable means no supplied outcome; this selector never asserts a sequence conclusion. |
 | `btnStartRecording` | **Start Recording**; candidate | Any captured signed-in Viewer user may start when capture policy enables it. Active status requires a durable Start entry. It does not grant task or guide-maintenance permission. |
-| `btnStopRecording` | **Stop Recording**; candidate | Enabled during the current recording. Appends immutable closing evidence; unfinished attempts remain incomplete. Stopped never means Conclusion observed. |
-| `btnCancelRecording` | **Cancel Recording**; candidate | Closes the current run as cancelled without undoing work or erasing observations. |
+| `btnStopRecording` | **Stop Recording**; candidate | Enabled during capture and while a manual review is pending. Opens the frozen review. Save recording commits the closing evidence. Stopped never means Conclusion observed. |
+| `btnCancelRecording` | **Cancel Recording**; opens discard confirmation | Closes the current run as cancelled without undoing work or erasing observations. |
 | `lblRecordingStatus` | Recording status / counter; candidate | Shows capture off, active count out of256, stopped, cancelled, incomplete/save failure or Partial: action limit reached. The Events-only row sits below selectors and above event headers; Inventory list space is preserved. |
 | `lblSearch`, `txtSearch` | Label and text box — **Search** | Filters the already loaded rows locally across all visible columns. |
 | `lblHeaders` | Header label | Inventory identifies Item Code, Item, UOM, Quantity, Location, and Condition. Events identifies Date, Event, Reference, Item, Qty, UOM, Location, Condition, User, and Details. |
