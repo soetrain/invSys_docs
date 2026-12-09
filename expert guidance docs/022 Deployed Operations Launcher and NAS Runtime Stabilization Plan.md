@@ -11729,6 +11729,8 @@ The Shipping shipment and hold lists permit multiple selected lines. The Add own
 
 For the automatic route check, the existing Evaluations store appends a fresh immutable SchemaVersion 2 Evaluation on each Verify. Retain Version 1, EvaluationId, WarehouseId, EvaluatedByUserId, EvaluatedAtUTC, Guide and Profile references (ID, Version, RecordId, ContentSha256), RunId, RunRevision, RunSha256, ActionPathId, SequenceId, JournalVersion, JournalRecordId, JournalSha256, ResultState, ResultCode, StepNumber and Difference. Use the existing content seal and publication rules. The exact run carries target, package/build and actor provenance. Difference is a fixed control-property name or empty. Compare fresh evidence again on read under current visibility. Retain the existing schema for authored business evaluations.
 
+For a published guide that ends on the Shipping Close button, replay must stop at that step if a search of the bound Training form confirms the button was removed. Start and Verify identify the step number, recorded caption and form location. Store CONTROL_MISSING in the failed run step and its route evaluation. A missing observation alone cannot establish that a control was removed. Restore the button in the disposable fixture and run the same published version again.
+
 **4be.4 late-result isolation test entry:** Following source00a7ab6, extend the
 packaged recording gate with `-CheckRecordingIsolation`. Real Viewer Start/Stop
 and Admin Save Value prepare two distinct runs. Replay only the prior owner's
